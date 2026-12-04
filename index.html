@@ -39,7 +39,7 @@
     .routes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
     .routes a { display:flex; flex-direction:column; gap:3px; background:var(--surface); border:1px solid var(--line); padding:14px 16px; text-decoration:none; color:var(--ink); }
     .routes a:hover { border-color:var(--accent); } .routes span { color:var(--muted); font-size:14px; }
-    .list { display:grid; gap:10px; } .item { background:var(--surface); border:1px solid var(--line); padding:16px 18px; } .item h3 { margin:0 0 4px; font-size:17px; } .item p { margin:0 0 8px; color:var(--muted); } code { background:#eef2ef; padding:2px 5px; border-radius:3px; font-size:13px; }
+    .list { display:grid; gap:10px; } .item { background:var(--surface); border:1px solid var(--line); padding:16px 18px; } .item h3 { margin:0 0 4px; font-size:17px; } .item p { margin:0 0 8px; color:var(--muted); } code { overflow-wrap:anywhere; background:#eef2ef; padding:2px 5px; border-radius:3px; font-size:13px; }
     .meta { color:var(--muted); font-size:13px; } .evidence { display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,470px); gap:22px; align-items:start; } .evidence img { width:100%; border:1px solid var(--line); background:var(--surface); }
     footer { margin-top:32px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
     @media (max-width:650px) { .shell { padding:24px 14px 38px; } h1 { font-size:29px; } .flow { display:block; } .flow span { display:inline-block; margin:0 5px 6px 0; } .routes,.evidence { grid-template-columns:1fr; } }
@@ -63,24 +63,51 @@
         <a href="#decision"><strong>A complete evidence bundle</strong><span>Validate the handoff to a product Go/No-Go decision.</span></a>
       </div>
     </section>
-    <section class="section">
+    <section class="section" id="skills">
       <h2>Choose a Skill</h2>
-      <p class="intro">Each repository performs one coherent job. Install only the component you need, or combine the outputs in the Decision Gateway.</p>
+      <p class="intro">Each repository provides setup steps, supported inputs, and usage terms.</p>
       <div class="list">
         <article class="item" id="reviews"><h3><a href="https://github.com/PDBen-Auto/amazon-review-intelligence-skill">Amazon Review Intelligence</a></h3><p>Collect written reviews from exact matched public offers without an Amazon login, retain evidence, export Excel/JSON, and connect recurring VOC themes to product hypotheses.</p><div class="meta"><code>npx skills add PDBen-Auto/amazon-review-intelligence-skill --skill amazon-review-scraper</code></div></article>
         <article class="item" id="persona"><h3><a href="https://github.com/PDBen-Auto/multi-channel-persona-research-skill">Multi-Channel Persona Research</a></h3><p>Combine authorized reviews, community discussions, support summaries, and product behavior into traceable segments and A/B test hypotheses. The worked case includes clearly labeled simulated outcomes.</p><div class="meta"><code>npx skills add PDBen-Auto/multi-channel-persona-research-skill --skill multi-channel-persona-research</code></div></article>
         <article class="item" id="market"><h3><a href="https://github.com/PDBen-Auto/sellersprite-amazon-market-research-bi-skill">SellerSprite Amazon Market Research BI</a></h3><p>Expand keywords and competitor ASINs, filter relevant listings, deduplicate parent ASINs, and create a self-contained, auditable Amazon category dashboard.</p><div class="meta"><code>npx skills add PDBen-Auto/sellersprite-amazon-market-research-bi-skill --skill sellersprite-bi-market-research</code></div></article>
         <article class="item" id="patent"><h3><a href="https://github.com/PDBen-Auto/design-patent-design-around-skill">Design Patent Search And Design Around</a></h3><p>Explain drawing-based visual scope, separate substantive and marketplace risk, and turn design-around work into supplier questions and prototype gates.</p><div class="meta"><code>npx skills add PDBen-Auto/design-patent-design-around-skill --skill design-patent-search-and-design-around</code></div></article>
         <article class="item"><h3><a href="https://github.com/PDBen-Auto/patent-disclosure-drafting-skill">Patent Disclosure Drafting</a></h3><p>Organize product notes, drawings, figure numbers, and evidence gaps into a disclosure package for patent counsel review.</p><div class="meta"><code>npx skills add PDBen-Auto/patent-disclosure-drafting-skill --skill patent-disclosure-drafting</code></div></article>
-        <article class="item"><h3><a href="https://github.com/PDBen-Auto/amazon-product-research-agent-skills">Amazon Product Research Agent Skills</a></h3><p>Route market research, VOC, differentiation, supplier feasibility, and unit economics through a shared evidence contract.</p><div class="meta"><code>npx skills add PDBen-Auto/amazon-product-research-agent-skills --skill amazon-product-research-suite</code></div></article>
+        <article class="item"><h3><a href="https://github.com/PDBen-Auto/amazon-product-research-agent-skills">Amazon Product Research Agent Skills</a></h3><p>Route market research, VOC, differentiation, supplier feasibility, and unit economics through a shared evidence contract.</p><div class="meta"><code>npx skills add PDBen-Auto/amazon-product-research-agent-skills --skill amazon-product-research-suite</code></div>
+          <p class="meta">Specialist modules · <a href="https://github.com/PDBen-Auto/amazon-product-research-agent-skills/tree/main/skills/amazon-product-differentiation-rd">Product Differentiation R&amp;D</a> · <a href="https://github.com/PDBen-Auto/amazon-product-research-agent-skills/tree/main/skills/amazon-supplier-feasibility">Supplier Feasibility</a> · <a href="https://github.com/PDBen-Auto/amazon-product-research-agent-skills/tree/main/skills/amazon-unit-economics-cashflow">Unit Economics and Cash Flow</a></p>
+        </article>
         <article class="item" id="decision"><h3><a href="https://github.com/PDBen-Auto/amazon-product-decision-suite">Amazon Product Decision Gateway</a></h3><p>Validate a sanitized evidence bundle and verify an official signed stage-gate result from a separately hosted private decision engine.</p><div class="meta"><code>npx skills add PDBen-Auto/amazon-product-decision-suite --skill amazon-product-decision-gateway</code></div></article>
+        <article class="item" id="research-to-design">
+          <h3><a href="https://github.com/PDBen-Auto/amazon-product-research-to-design">Amazon Product Research to Design</a></h3>
+          <p>Turn market evidence into opportunity scoring, concept sketches, and a validation plan.</p>
+          <div class="meta"><a href="https://pdben-auto.github.io/amazon-product-research-to-design/cable-tray/">Example · EN</a> · <a href="https://pdben-auto.github.io/amazon-product-research-to-design/cable-tray/zh.html">案例 · 简中</a></div>
+        </article>
+        <article class="item" id="image-brief">
+          <h3><a href="https://github.com/PDBen-Auto/seller-image-brief-free">Seller Image Brief Free</a></h3>
+          <p>Plan up to three e-commerce product images with FABE messaging and a photography brief.</p>
+          <div class="meta"><a href="https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html">上手指南 · 简中</a></div>
+        </article>
+        <article class="item" id="distribution">
+          <h3><a href="https://github.com/PDBen-Auto/multi-channel-media-distribution-skill">Multi-Channel Media Distribution</a></h3>
+          <p>Adapt one approved campaign brief into channel-specific drafts for review.</p>
+          <div class="meta"><a href="https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html">Example · EN</a> · <a href="https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html">案例 · 简中</a></div>
+        </article>
+        <article class="item" id="vehicle-sales">
+          <h3><a href="https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill">Vehicle Sales Opportunity</a></h3>
+          <p>Compare vehicle categories and periods to identify where accessory research should start.</p>
+          <div class="meta"><a href="https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html">Example · EN</a> · <a href="https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/zh-CN.html">案例 · 简中</a></div>
+        </article>
+        <article class="item" id="patentlens">
+          <h3><a href="https://github.com/PDBen-Auto/patentlens-product-search-skill">PatentLens Product Search</a></h3>
+          <p>Start with a public product URL and compare candidate patents and drawings for human review.</p>
+          <div class="meta"><a href="https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html">Example · EN</a> · <a href="https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html">案例 · 简中</a></div>
+        </article>
       </div>
     </section>
     <section class="section evidence">
       <div><h2>What the output looks like</h2><p class="intro">A synthetic 20-review case is converted into an evidence workbook and a traceable product decision report. The same delivery pattern is used across the collection: source boundary, normalized records, explicit calculations, and a portable artifact.</p><p><a href="https://github.com/PDBen-Auto/amazon-review-intelligence-skill/tree/main/examples">Open the complete synthetic case →</a></p></div>
       <img src="assets/evidence-demo.png" alt="Synthetic Amazon review evidence dashboard showing review counts, negative issues, positive drivers, and product actions" loading="lazy">
     </section>
-    <section class="section"><h2>Worked cases</h2><p class="intro">Each case states the input boundary, evidence handling, output, and what remains for human review.</p><div class="routes"><a href="cases/review-intelligence.html"><strong>Review Intelligence</strong><span>20 written reviews to prioritized product actions.</span></a><a href="cases/sellersprite-bi.html"><strong>SellerSprite BI</strong><span>AI voice recorder market boundary to auditable dashboard.</span></a><a href="cases/design-patent.html"><strong>Design Patent</strong><span>Visual scope analysis to structurally distinct redesign directions.</span></a><a href="cases/decision-gateway.html"><strong>Decision Gateway</strong><span>Sanitized evidence bundle to a safe stage-gate handoff.</span></a></div><p class="meta" style="margin-top:12px"><a href="guides.html">Read the practical Amazon product research guides →</a></p></section>
+    <section class="section"><h2>Worked cases</h2><p class="intro">Each case states the input boundary, evidence handling, output, and what remains for human review.</p><div class="routes"><a href="cases/review-intelligence.html"><strong>Review Intelligence</strong><span>20 written reviews to prioritized product actions.</span></a><a href="cases/sellersprite-bi.html"><strong>SellerSprite BI</strong><span>AI voice recorder market boundary to auditable dashboard.</span></a><a href="cases/design-patent.html"><strong>Design Patent</strong><span>Visual scope analysis to structurally distinct redesign directions.</span></a><a href="cases/decision-gateway.html"><strong>Decision Gateway</strong><span>Sanitized evidence bundle to a safe stage-gate handoff.</span></a></div><p class="meta" style="margin-top:12px"><a href="guides.html">Read the practical Amazon product research guides →</a> · <a href="skillhub-cases/">Browse all online cases →</a></p></section>
     <section class="section"><h2>Shared release standard</h2><p class="intro">Every package documents inputs, outputs, dependencies, evidence limits, and stop conditions. Public examples are synthetic or redacted. Provenance is public and prompt-neutral; no hidden instruction, covert telemetry, or backdoor is part of the release design.</p></section>
     <footer>Source-available packages published by PDBen-Auto. SellerSprite estimates are third-party evidence. Patent workflows are pre-screening, not legal opinions. Amazon collection stops at CAPTCHA, Robot Check, sign-in walls, or account warnings.</footer>
   </main>
