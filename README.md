@@ -1,5 +1,5 @@
-# PDBen-Auto Product Research Skills
+# PDBen-Auto Agent Skills
 
-Public landing page for the PDBen-Auto Agent Skill collection.
+Public landing page for the PDBen-Auto Agent Skill collection across e-commerce, automotive, product research, VOC, patents, and validation.
 
-The site connects Amazon market discovery, written customer evidence, design/IP pre-screening, and product Go/No-Go validation. The deployed page is `https://pdben-auto.github.io/`.
+The site connects market discovery, customer evidence, design/IP pre-screening, product validation, and traceable Go/No-Go decisions across e-commerce and automotive workflows. The deployed page is `https://pdben-auto.github.io/`.
